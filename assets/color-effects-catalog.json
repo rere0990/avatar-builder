@@ -1,0 +1,1829 @@
+{
+  "skinColorsByBase": {
+    "boy": {
+      "defaultId": "peach",
+      "faceBodyIndependent": true,
+      "cutY": 493,
+      "items": [
+        {
+          "id": "peach",
+          "name": "기본 피치",
+          "color": "#F9BA93",
+          "group": "자연 피부색",
+          "faceSrc": "assets/avatars/boy/skin-colors/face-peach.png",
+          "bodySrc": "assets/avatars/boy/skin-colors/body-peach.png"
+        },
+        {
+          "id": "ivory",
+          "name": "밝은 아이보리",
+          "color": "#F7D8BC",
+          "group": "자연 피부색",
+          "faceSrc": "assets/avatars/boy/skin-colors/face-ivory.png",
+          "bodySrc": "assets/avatars/boy/skin-colors/body-ivory.png"
+        },
+        {
+          "id": "honey",
+          "name": "허니 베이지",
+          "color": "#DEA778",
+          "group": "자연 피부색",
+          "faceSrc": "assets/avatars/boy/skin-colors/face-honey.png",
+          "bodySrc": "assets/avatars/boy/skin-colors/body-honey.png"
+        },
+        {
+          "id": "caramel",
+          "name": "카라멜",
+          "color": "#BA8058",
+          "group": "자연 피부색",
+          "faceSrc": "assets/avatars/boy/skin-colors/face-caramel.png",
+          "bodySrc": "assets/avatars/boy/skin-colors/body-caramel.png"
+        },
+        {
+          "id": "cocoa",
+          "name": "코코아",
+          "color": "#87583E",
+          "group": "자연 피부색",
+          "faceSrc": "assets/avatars/boy/skin-colors/face-cocoa.png",
+          "bodySrc": "assets/avatars/boy/skin-colors/body-cocoa.png"
+        },
+        {
+          "id": "deep",
+          "name": "딥 브라운",
+          "color": "#65412D",
+          "group": "자연 피부색",
+          "faceSrc": "assets/avatars/boy/skin-colors/face-deep.png",
+          "bodySrc": "assets/avatars/boy/skin-colors/body-deep.png"
+        },
+        {
+          "id": "pink",
+          "name": "핑크",
+          "color": "#F59BB9",
+          "group": "상상 색상",
+          "faceSrc": "assets/avatars/boy/skin-colors/face-pink.png",
+          "bodySrc": "assets/avatars/boy/skin-colors/body-pink.png"
+        },
+        {
+          "id": "blue",
+          "name": "하늘색",
+          "color": "#9CC7F5",
+          "group": "상상 색상",
+          "faceSrc": "assets/avatars/boy/skin-colors/face-blue.png",
+          "bodySrc": "assets/avatars/boy/skin-colors/body-blue.png"
+        },
+        {
+          "id": "mint",
+          "name": "민트",
+          "color": "#A2DCC2",
+          "group": "상상 색상",
+          "faceSrc": "assets/avatars/boy/skin-colors/face-mint.png",
+          "bodySrc": "assets/avatars/boy/skin-colors/body-mint.png"
+        },
+        {
+          "id": "lavender",
+          "name": "라벤더",
+          "color": "#C5ACED",
+          "group": "상상 색상",
+          "faceSrc": "assets/avatars/boy/skin-colors/face-lavender.png",
+          "bodySrc": "assets/avatars/boy/skin-colors/body-lavender.png"
+        }
+      ]
+    },
+    "girl": {
+      "defaultId": "peach",
+      "faceBodyIndependent": true,
+      "cutY": 491,
+      "items": [
+        {
+          "id": "peach",
+          "name": "기본 피치",
+          "color": "#F9BA93",
+          "group": "자연 피부색",
+          "faceSrc": "assets/avatars/girl/skin-colors/face-peach.png",
+          "bodySrc": "assets/avatars/girl/skin-colors/body-peach.png"
+        },
+        {
+          "id": "ivory",
+          "name": "밝은 아이보리",
+          "color": "#F7D8BC",
+          "group": "자연 피부색",
+          "faceSrc": "assets/avatars/girl/skin-colors/face-ivory.png",
+          "bodySrc": "assets/avatars/girl/skin-colors/body-ivory.png"
+        },
+        {
+          "id": "honey",
+          "name": "허니 베이지",
+          "color": "#DEA778",
+          "group": "자연 피부색",
+          "faceSrc": "assets/avatars/girl/skin-colors/face-honey.png",
+          "bodySrc": "assets/avatars/girl/skin-colors/body-honey.png"
+        },
+        {
+          "id": "caramel",
+          "name": "카라멜",
+          "color": "#BA8058",
+          "group": "자연 피부색",
+          "faceSrc": "assets/avatars/girl/skin-colors/face-caramel.png",
+          "bodySrc": "assets/avatars/girl/skin-colors/body-caramel.png"
+        },
+        {
+          "id": "cocoa",
+          "name": "코코아",
+          "color": "#87583E",
+          "group": "자연 피부색",
+          "faceSrc": "assets/avatars/girl/skin-colors/face-cocoa.png",
+          "bodySrc": "assets/avatars/girl/skin-colors/body-cocoa.png"
+        },
+        {
+          "id": "deep",
+          "name": "딥 브라운",
+          "color": "#65412D",
+          "group": "자연 피부색",
+          "faceSrc": "assets/avatars/girl/skin-colors/face-deep.png",
+          "bodySrc": "assets/avatars/girl/skin-colors/body-deep.png"
+        },
+        {
+          "id": "pink",
+          "name": "핑크",
+          "color": "#F59BB9",
+          "group": "상상 색상",
+          "faceSrc": "assets/avatars/girl/skin-colors/face-pink.png",
+          "bodySrc": "assets/avatars/girl/skin-colors/body-pink.png"
+        },
+        {
+          "id": "blue",
+          "name": "하늘색",
+          "color": "#9CC7F5",
+          "group": "상상 색상",
+          "faceSrc": "assets/avatars/girl/skin-colors/face-blue.png",
+          "bodySrc": "assets/avatars/girl/skin-colors/body-blue.png"
+        },
+        {
+          "id": "mint",
+          "name": "민트",
+          "color": "#A2DCC2",
+          "group": "상상 색상",
+          "faceSrc": "assets/avatars/girl/skin-colors/face-mint.png",
+          "bodySrc": "assets/avatars/girl/skin-colors/body-mint.png"
+        },
+        {
+          "id": "lavender",
+          "name": "라벤더",
+          "color": "#C5ACED",
+          "group": "상상 색상",
+          "faceSrc": "assets/avatars/girl/skin-colors/face-lavender.png",
+          "bodySrc": "assets/avatars/girl/skin-colors/body-lavender.png"
+        }
+      ]
+    }
+  },
+  "emotionEffects": {
+    "noneLabel": "없음",
+    "defaultId": "none",
+    "sharedFor": [
+      "boy",
+      "girl"
+    ],
+    "selectionMode": "single",
+    "items": [
+      {
+        "id": "effect-01",
+        "name": "부끄러워요",
+        "src": "assets/avatars/shared/effects/effect-01.png",
+        "thumbnail": "assets/avatars/shared/effects/thumb-01.png",
+        "suggestedExpressionSourceIndex": 9,
+        "placement": "cheeks",
+        "drawOrder": "afterAccessories"
+      },
+      {
+        "id": "effect-02",
+        "name": "진땀이 나요",
+        "src": "assets/avatars/shared/effects/effect-02.png",
+        "thumbnail": "assets/avatars/shared/effects/thumb-02.png",
+        "suggestedExpressionSourceIndex": 16,
+        "placement": "nearHead",
+        "drawOrder": "afterAccessories"
+      },
+      {
+        "id": "effect-03",
+        "name": "기뻐요",
+        "src": "assets/avatars/shared/effects/effect-03.png",
+        "thumbnail": "assets/avatars/shared/effects/thumb-03.png",
+        "suggestedExpressionSourceIndex": 1,
+        "placement": "nearHead",
+        "drawOrder": "afterAccessories"
+      },
+      {
+        "id": "effect-04",
+        "name": "사랑이 느껴져요",
+        "src": "assets/avatars/shared/effects/effect-04.png",
+        "thumbnail": "assets/avatars/shared/effects/thumb-04.png",
+        "suggestedExpressionSourceIndex": 2,
+        "placement": "nearHead",
+        "drawOrder": "afterAccessories"
+      },
+      {
+        "id": "effect-05",
+        "name": "깜짝 놀랐어요",
+        "src": "assets/avatars/shared/effects/effect-05.png",
+        "thumbnail": "assets/avatars/shared/effects/thumb-05.png",
+        "suggestedExpressionSourceIndex": 7,
+        "placement": "nearHead",
+        "drawOrder": "afterAccessories"
+      },
+      {
+        "id": "effect-06",
+        "name": "화나요",
+        "src": "assets/avatars/shared/effects/effect-06.png",
+        "thumbnail": "assets/avatars/shared/effects/thumb-06.png",
+        "suggestedExpressionSourceIndex": 8,
+        "placement": "nearHead",
+        "drawOrder": "afterAccessories"
+      },
+      {
+        "id": "effect-07",
+        "name": "슬퍼요",
+        "src": "assets/avatars/shared/effects/effect-07.png",
+        "thumbnail": "assets/avatars/shared/effects/thumb-07.png",
+        "suggestedExpressionSourceIndex": 6,
+        "placement": "cheeks",
+        "drawOrder": "afterAccessories"
+      },
+      {
+        "id": "effect-08",
+        "name": "우울해요",
+        "src": "assets/avatars/shared/effects/effect-08.png",
+        "thumbnail": "assets/avatars/shared/effects/thumb-08.png",
+        "suggestedExpressionSourceIndex": 5,
+        "placement": "nearHead",
+        "drawOrder": "afterAccessories"
+      },
+      {
+        "id": "effect-09",
+        "name": "혼란스러워요",
+        "src": "assets/avatars/shared/effects/effect-09.png",
+        "thumbnail": "assets/avatars/shared/effects/thumb-09.png",
+        "suggestedExpressionSourceIndex": 13,
+        "placement": "nearHead",
+        "drawOrder": "afterAccessories"
+      },
+      {
+        "id": "effect-10",
+        "name": "졸려요",
+        "src": "assets/avatars/shared/effects/effect-10.png",
+        "thumbnail": "assets/avatars/shared/effects/thumb-10.png",
+        "suggestedExpressionSourceIndex": 11,
+        "placement": "nearHead",
+        "drawOrder": "afterAccessories"
+      },
+      {
+        "id": "effect-11",
+        "name": "편안해요",
+        "src": "assets/avatars/shared/effects/effect-11.png",
+        "thumbnail": "assets/avatars/shared/effects/thumb-11.png",
+        "suggestedExpressionSourceIndex": 2,
+        "placement": "nearHead",
+        "drawOrder": "afterAccessories"
+      },
+      {
+        "id": "effect-12",
+        "name": "뿌듯하고 신나요",
+        "src": "assets/avatars/shared/effects/effect-12.png",
+        "thumbnail": "assets/avatars/shared/effects/thumb-12.png",
+        "suggestedExpressionSourceIndex": 12,
+        "placement": "nearHead",
+        "drawOrder": "afterAccessories"
+      }
+    ]
+  },
+  "expressionsByBase": {
+    "boy": {
+      "base": "assets/avatars/boy/base/expression-base.png",
+      "items": [
+        {
+          "name": "미소 지어요",
+          "src": "assets/avatars/boy/expressions/reference-expression-02.png"
+        },
+        {
+          "name": "활짝 웃어요",
+          "src": "assets/avatars/boy/expressions/reference-expression-01.png"
+        },
+        {
+          "name": "이를 보이며 웃어요",
+          "src": "assets/avatars/boy/expressions/reference-expression-03.png"
+        },
+        {
+          "name": "윙크해요",
+          "src": "assets/avatars/boy/expressions/reference-expression-04.png"
+        },
+        {
+          "name": "걱정돼요",
+          "src": "assets/avatars/boy/expressions/reference-expression-05.png"
+        },
+        {
+          "name": "슬퍼요",
+          "src": "assets/avatars/boy/expressions/reference-expression-06.png"
+        },
+        {
+          "name": "깜짝 놀랐어요",
+          "src": "assets/avatars/boy/expressions/reference-expression-07.png"
+        },
+        {
+          "name": "화나요",
+          "src": "assets/avatars/boy/expressions/reference-expression-08.png"
+        },
+        {
+          "name": "쑥스러워요",
+          "src": "assets/avatars/boy/expressions/reference-expression-09.png"
+        },
+        {
+          "name": "졸려요",
+          "src": "assets/avatars/boy/expressions/reference-expression-11.png"
+        },
+        {
+          "name": "뿌듯해요",
+          "src": "assets/avatars/boy/expressions/reference-expression-12.png"
+        },
+        {
+          "name": "궁금해요",
+          "src": "assets/avatars/boy/expressions/reference-expression-13.png"
+        },
+        {
+          "name": "눈이 반짝여요",
+          "src": "assets/avatars/boy/expressions/reference-expression-14.png"
+        },
+        {
+          "name": "답답해요",
+          "src": "assets/avatars/boy/expressions/reference-expression-15.png"
+        },
+        {
+          "name": "당황했어요",
+          "src": "assets/avatars/boy/expressions/reference-expression-16.png"
+        },
+        {
+          "name": "진지해요",
+          "src": "assets/avatars/boy/expressions/reference-expression-17.png"
+        }
+      ],
+      "extras": [
+        {
+          "name": "멍해요",
+          "src": "assets/avatars/boy/expressions/reference-expression-10.png"
+        },
+        {
+          "name": "하품해요",
+          "src": "assets/avatars/boy/expressions/reference-expression-18.png"
+        },
+        {
+          "name": "눈이 커졌어요",
+          "src": "assets/avatars/boy/expressions/reference-expression-19.png"
+        },
+        {
+          "name": "자신 있어요",
+          "src": "assets/avatars/boy/expressions/reference-expression-20.png"
+        }
+      ]
+    },
+    "girl": {
+      "base": "assets/avatars/girl/base/expression-base.png",
+      "items": [
+        {
+          "name": "미소 지어요",
+          "src": "assets/avatars/girl/expressions/reference-expression-02.png"
+        },
+        {
+          "name": "활짝 웃어요",
+          "src": "assets/avatars/girl/expressions/reference-expression-01.png"
+        },
+        {
+          "name": "이를 보이며 웃어요",
+          "src": "assets/avatars/girl/expressions/reference-expression-03.png"
+        },
+        {
+          "name": "윙크해요",
+          "src": "assets/avatars/girl/expressions/reference-expression-04.png"
+        },
+        {
+          "name": "걱정돼요",
+          "src": "assets/avatars/girl/expressions/reference-expression-05.png"
+        },
+        {
+          "name": "슬퍼요",
+          "src": "assets/avatars/girl/expressions/reference-expression-06.png"
+        },
+        {
+          "name": "깜짝 놀랐어요",
+          "src": "assets/avatars/girl/expressions/reference-expression-07.png"
+        },
+        {
+          "name": "화나요",
+          "src": "assets/avatars/girl/expressions/reference-expression-08.png"
+        },
+        {
+          "name": "쑥스러워요",
+          "src": "assets/avatars/girl/expressions/reference-expression-09.png"
+        },
+        {
+          "name": "졸려요",
+          "src": "assets/avatars/girl/expressions/reference-expression-11.png"
+        },
+        {
+          "name": "뿌듯해요",
+          "src": "assets/avatars/girl/expressions/reference-expression-12.png"
+        },
+        {
+          "name": "궁금해요",
+          "src": "assets/avatars/girl/expressions/reference-expression-13.png"
+        },
+        {
+          "name": "눈이 반짝여요",
+          "src": "assets/avatars/girl/expressions/reference-expression-14.png"
+        },
+        {
+          "name": "답답해요",
+          "src": "assets/avatars/girl/expressions/reference-expression-15.png"
+        },
+        {
+          "name": "당황했어요",
+          "src": "assets/avatars/girl/expressions/reference-expression-16.png"
+        },
+        {
+          "name": "진지해요",
+          "src": "assets/avatars/girl/expressions/reference-expression-17.png"
+        }
+      ],
+      "extras": [
+        {
+          "name": "멍해요",
+          "src": "assets/avatars/girl/expressions/reference-expression-10.png"
+        },
+        {
+          "name": "하품해요",
+          "src": "assets/avatars/girl/expressions/reference-expression-18.png"
+        },
+        {
+          "name": "눈이 커졌어요",
+          "src": "assets/avatars/girl/expressions/reference-expression-19.png"
+        },
+        {
+          "name": "자신 있어요",
+          "src": "assets/avatars/girl/expressions/reference-expression-20.png"
+        }
+      ]
+    }
+  },
+  "hairByBase": {
+    "boy": [
+      {
+        "name": "둥근 곱슬머리",
+        "source": "assets/avatars/boy/hair/hair-01.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/boy/hair/hair-fitted-01.png"
+      },
+      {
+        "name": "단정한 옆가르마",
+        "source": "assets/avatars/boy/hair/hair-02.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/boy/hair/hair-fitted-02.png"
+      },
+      {
+        "name": "짧은 스포츠 머리",
+        "source": "assets/avatars/boy/hair/hair-03.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/boy/hair/hair-fitted-03.png"
+      },
+      {
+        "name": "올린 삐죽머리",
+        "source": "assets/avatars/boy/hair/hair-04-coverage.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/boy/hair/hair-fitted-04.png"
+      },
+      {
+        "name": "둥근 바가지 머리",
+        "source": "assets/avatars/boy/hair/hair-05.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/boy/hair/hair-fitted-05.png"
+      },
+      {
+        "name": "헝클어진 짧은 머리",
+        "source": "assets/avatars/boy/hair/hair-06.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/boy/hair/hair-fitted-06.png"
+      },
+      {
+        "name": "가운데 가르마",
+        "source": "assets/avatars/boy/hair/hair-07.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/boy/hair/hair-fitted-07.png"
+      },
+      {
+        "name": "가운데를 세운 짧은 머리",
+        "source": "assets/avatars/boy/hair/hair-08-coverage.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/boy/hair/hair-fitted-08.png"
+      }
+    ],
+    "girl": [
+      {
+        "name": "턱선 단발",
+        "source": "assets/avatars/girl/hair/hair-01.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/girl/hair/hair-fitted-01.png"
+      },
+      {
+        "name": "긴 생머리",
+        "source": "assets/avatars/girl/hair/hair-02-coverage.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/girl/hair/hair-fitted-02.png"
+      },
+      {
+        "name": "높은 포니테일",
+        "source": "assets/avatars/girl/hair/hair-03.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/girl/hair/hair-fitted-03.png"
+      },
+      {
+        "name": "양갈래 땋은 머리",
+        "source": "assets/avatars/girl/hair/hair-04.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/girl/hair/hair-fitted-04.png"
+      },
+      {
+        "name": "양쪽 번",
+        "source": "assets/avatars/girl/hair/hair-05.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/girl/hair/hair-fitted-05.png"
+      },
+      {
+        "name": "긴 웨이브",
+        "source": "assets/avatars/girl/hair/hair-06.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/girl/hair/hair-fitted-06.png"
+      },
+      {
+        "name": "옆으로 땋은 머리",
+        "source": "assets/avatars/girl/hair/hair-07.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/girl/hair/hair-fitted-07.png"
+      },
+      {
+        "name": "끝이 바깥으로 뻗은 중단발",
+        "source": "assets/avatars/girl/hair/hair-08-coverage.png",
+        "fitStatus": "front-tested-on-hairless-base",
+        "fitted": "assets/avatars/girl/hair/hair-fitted-08.png"
+      }
+    ]
+  },
+  "topsByBase": {
+    "boy": {
+      "base": "assets/avatars/boy/base/expression-base.png",
+      "items": [
+        {
+          "name": "파란 별 티셔츠",
+          "src": "assets/avatars/boy/tops/top-01.png"
+        },
+        {
+          "name": "줄무늬 티셔츠",
+          "src": "assets/avatars/boy/tops/top-02.png"
+        },
+        {
+          "name": "세이지 폴로 셔츠",
+          "src": "assets/avatars/boy/tops/top-03.png"
+        },
+        {
+          "name": "코랄 맨투맨",
+          "src": "assets/avatars/boy/tops/top-04.png"
+        },
+        {
+          "name": "보라 후드티",
+          "src": "assets/avatars/boy/tops/top-05.png"
+        },
+        {
+          "name": "초록 트랙 재킷",
+          "src": "assets/avatars/boy/tops/top-06.png"
+        },
+        {
+          "name": "데님 재킷",
+          "src": "assets/avatars/boy/tops/top-07.png"
+        },
+        {
+          "name": "베이지 카디건",
+          "src": "assets/avatars/boy/tops/top-08.png"
+        },
+        {
+          "name": "노란 우비",
+          "src": "assets/avatars/boy/tops/top-09.png"
+        },
+        {
+          "name": "빨간 야구 저지",
+          "src": "assets/avatars/boy/tops/top-10.png"
+        },
+        {
+          "name": "나비넥타이 정장",
+          "src": "assets/avatars/boy/tops/top-11.png"
+        },
+        {
+          "name": "라일락 니트",
+          "src": "assets/avatars/boy/tops/top-12.png"
+        },
+        {
+          "name": "초록 체크 셔츠",
+          "src": "assets/avatars/boy/tops/top-13.png"
+        },
+        {
+          "name": "주황 패딩 조끼",
+          "src": "assets/avatars/boy/tops/top-14.png"
+        },
+        {
+          "name": "네이비 세일러복",
+          "src": "assets/avatars/boy/tops/top-15.png"
+        },
+        {
+          "name": "우주 재킷",
+          "src": "assets/avatars/boy/tops/top-16.png"
+        },
+        {
+          "name": "왕자복 상의",
+          "src": "assets/avatars/boy/tops/top-17.png"
+        },
+        {
+          "name": "해적복 상의",
+          "src": "assets/avatars/boy/tops/top-18.png"
+        },
+        {
+          "name": "노란 후드티",
+          "src": "assets/avatars/boy/tops/top-19.png",
+          "collection": "additional-20",
+          "sourceIndex": 1,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "초록 트랙 집업",
+          "src": "assets/avatars/boy/tops/top-20.png",
+          "collection": "additional-20",
+          "sourceIndex": 2,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "분홍 둥근 칼라 카디건",
+          "src": "assets/avatars/boy/tops/top-21.png",
+          "collection": "additional-20",
+          "sourceIndex": 3,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "파란 반팔 티셔츠",
+          "src": "assets/avatars/boy/tops/top-22.png",
+          "collection": "additional-20",
+          "sourceIndex": 4,
+          "sleeveLength": "short"
+        },
+        {
+          "name": "네이비 브이넥 베스트 셔츠",
+          "src": "assets/avatars/boy/tops/top-23.png",
+          "collection": "additional-20",
+          "sourceIndex": 5,
+          "sleeveLength": "short"
+        },
+        {
+          "name": "보라 꽈배기 니트",
+          "src": "assets/avatars/boy/tops/top-24.png",
+          "collection": "additional-20",
+          "sourceIndex": 6,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "아이보리 칼라 니트",
+          "src": "assets/avatars/boy/tops/top-25.png",
+          "collection": "additional-20",
+          "sourceIndex": 7,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "초록 레이어드 티셔츠",
+          "src": "assets/avatars/boy/tops/top-26.png",
+          "collection": "additional-20",
+          "sourceIndex": 8,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "하늘 체크 셔츠",
+          "src": "assets/avatars/boy/tops/top-27.png",
+          "collection": "additional-20",
+          "sourceIndex": 9,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "분홍 맨투맨",
+          "src": "assets/avatars/boy/tops/top-28.png",
+          "collection": "additional-20",
+          "sourceIndex": 10,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "갈색 크림 후드티",
+          "src": "assets/avatars/boy/tops/top-29.png",
+          "collection": "additional-20",
+          "sourceIndex": 11,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "파란 데님 재킷",
+          "src": "assets/avatars/boy/tops/top-30.png",
+          "collection": "additional-20",
+          "sourceIndex": 12,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "크림 네이비 줄무늬 니트",
+          "src": "assets/avatars/boy/tops/top-31.png",
+          "collection": "additional-20",
+          "sourceIndex": 13,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "빨간 카디건",
+          "src": "assets/avatars/boy/tops/top-32.png",
+          "collection": "additional-20",
+          "sourceIndex": 14,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "아이보리 네이비 플리스",
+          "src": "assets/avatars/boy/tops/top-33.png",
+          "collection": "additional-20",
+          "sourceIndex": 15,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "보라 별 니트",
+          "src": "assets/avatars/boy/tops/top-34.png",
+          "collection": "additional-20",
+          "sourceIndex": 16,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "하늘 크림 집업 후드",
+          "src": "assets/avatars/boy/tops/top-35.png",
+          "collection": "additional-20",
+          "sourceIndex": 17,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "갈색 아가일 베스트 셔츠",
+          "src": "assets/avatars/boy/tops/top-36.png",
+          "collection": "additional-20",
+          "sourceIndex": 18,
+          "sleeveLength": "short"
+        },
+        {
+          "name": "올리브 포켓 재킷",
+          "src": "assets/avatars/boy/tops/top-37.png",
+          "collection": "additional-20",
+          "sourceIndex": 19,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "아이보리 체리 니트",
+          "src": "assets/avatars/boy/tops/top-38.png",
+          "collection": "additional-20",
+          "sourceIndex": 20,
+          "sleeveLength": "long"
+        }
+      ],
+      "additionalFitPreview": "reference/clothing-samples/boy-fitted-preview.png"
+    },
+    "girl": {
+      "base": "assets/avatars/girl/base/expression-base.png",
+      "items": [
+        {
+          "name": "분홍 하트 티셔츠",
+          "src": "assets/avatars/girl/tops/top-01.png"
+        },
+        {
+          "name": "물결 칼라 퍼프 블라우스",
+          "src": "assets/avatars/girl/tops/top-02.png"
+        },
+        {
+          "name": "노란 깅엄 블라우스",
+          "src": "assets/avatars/girl/tops/top-03.png"
+        },
+        {
+          "name": "하늘색 구름 맨투맨",
+          "src": "assets/avatars/girl/tops/top-04.png"
+        },
+        {
+          "name": "민트 집업 후디",
+          "src": "assets/avatars/girl/tops/top-05.png"
+        },
+        {
+          "name": "라일락 꽃단추 카디건",
+          "src": "assets/avatars/girl/tops/top-06.png"
+        },
+        {
+          "name": "장미 패치 데님 재킷",
+          "src": "assets/avatars/girl/tops/top-07.png"
+        },
+        {
+          "name": "코럴 줄무늬 니트",
+          "src": "assets/avatars/girl/tops/top-08.png"
+        },
+        {
+          "name": "레몬 우비",
+          "src": "assets/avatars/girl/tops/top-09.png"
+        },
+        {
+          "name": "체리 바시티 재킷",
+          "src": "assets/avatars/girl/tops/top-10.png"
+        },
+        {
+          "name": "크림 발레 랩 카디건",
+          "src": "assets/avatars/girl/tops/top-11.png"
+        },
+        {
+          "name": "청록 도트 페플럼 블라우스",
+          "src": "assets/avatars/girl/tops/top-12.png"
+        },
+        {
+          "name": "코코아 코듀로이 조끼",
+          "src": "assets/avatars/girl/tops/top-13.png"
+        },
+        {
+          "name": "크랜베리 체크 셔츠",
+          "src": "assets/avatars/girl/tops/top-14.png"
+        },
+        {
+          "name": "금단추 공연 재킷",
+          "src": "assets/avatars/girl/tops/top-15.png"
+        },
+        {
+          "name": "보라 우주 탐험 재킷",
+          "src": "assets/avatars/girl/tops/top-16.png"
+        },
+        {
+          "name": "공주복 상의",
+          "src": "assets/avatars/girl/tops/top-17.png"
+        },
+        {
+          "name": "해적복 상의",
+          "src": "assets/avatars/girl/tops/top-18.png"
+        },
+        {
+          "name": "노란 후드티",
+          "src": "assets/avatars/girl/tops/top-19.png",
+          "collection": "additional-20",
+          "sourceIndex": 1,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "초록 트랙 집업",
+          "src": "assets/avatars/girl/tops/top-20.png",
+          "collection": "additional-20",
+          "sourceIndex": 2,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "분홍 둥근 칼라 카디건",
+          "src": "assets/avatars/girl/tops/top-21.png",
+          "collection": "additional-20",
+          "sourceIndex": 3,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "파란 반팔 티셔츠",
+          "src": "assets/avatars/girl/tops/top-22.png",
+          "collection": "additional-20",
+          "sourceIndex": 4,
+          "sleeveLength": "short"
+        },
+        {
+          "name": "네이비 브이넥 베스트 셔츠",
+          "src": "assets/avatars/girl/tops/top-23.png",
+          "collection": "additional-20",
+          "sourceIndex": 5,
+          "sleeveLength": "short"
+        },
+        {
+          "name": "보라 꽈배기 니트",
+          "src": "assets/avatars/girl/tops/top-24.png",
+          "collection": "additional-20",
+          "sourceIndex": 6,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "아이보리 칼라 니트",
+          "src": "assets/avatars/girl/tops/top-25.png",
+          "collection": "additional-20",
+          "sourceIndex": 7,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "초록 레이어드 티셔츠",
+          "src": "assets/avatars/girl/tops/top-26.png",
+          "collection": "additional-20",
+          "sourceIndex": 8,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "하늘 체크 셔츠",
+          "src": "assets/avatars/girl/tops/top-27.png",
+          "collection": "additional-20",
+          "sourceIndex": 9,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "분홍 맨투맨",
+          "src": "assets/avatars/girl/tops/top-28.png",
+          "collection": "additional-20",
+          "sourceIndex": 10,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "갈색 크림 후드티",
+          "src": "assets/avatars/girl/tops/top-29.png",
+          "collection": "additional-20",
+          "sourceIndex": 11,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "파란 데님 재킷",
+          "src": "assets/avatars/girl/tops/top-30.png",
+          "collection": "additional-20",
+          "sourceIndex": 12,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "크림 네이비 줄무늬 니트",
+          "src": "assets/avatars/girl/tops/top-31.png",
+          "collection": "additional-20",
+          "sourceIndex": 13,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "빨간 카디건",
+          "src": "assets/avatars/girl/tops/top-32.png",
+          "collection": "additional-20",
+          "sourceIndex": 14,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "아이보리 네이비 플리스",
+          "src": "assets/avatars/girl/tops/top-33.png",
+          "collection": "additional-20",
+          "sourceIndex": 15,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "보라 별 니트",
+          "src": "assets/avatars/girl/tops/top-34.png",
+          "collection": "additional-20",
+          "sourceIndex": 16,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "하늘 크림 집업 후드",
+          "src": "assets/avatars/girl/tops/top-35.png",
+          "collection": "additional-20",
+          "sourceIndex": 17,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "갈색 아가일 베스트 셔츠",
+          "src": "assets/avatars/girl/tops/top-36.png",
+          "collection": "additional-20",
+          "sourceIndex": 18,
+          "sleeveLength": "short"
+        },
+        {
+          "name": "올리브 포켓 재킷",
+          "src": "assets/avatars/girl/tops/top-37.png",
+          "collection": "additional-20",
+          "sourceIndex": 19,
+          "sleeveLength": "long"
+        },
+        {
+          "name": "아이보리 체리 니트",
+          "src": "assets/avatars/girl/tops/top-38.png",
+          "collection": "additional-20",
+          "sourceIndex": 20,
+          "sleeveLength": "long"
+        }
+      ],
+      "additionalFitPreview": "reference/clothing-samples/girl-fitted-preview.png"
+    }
+  },
+  "bottomsByBase": {
+    "boy": {
+      "base": "assets/avatars/boy/base/expression-base.png",
+      "items": [
+        {
+          "name": "카키 카고 반바지",
+          "src": "assets/avatars/boy/bottoms/bottom-01.png",
+          "length": "knee"
+        },
+        {
+          "name": "데님 반바지",
+          "src": "assets/avatars/boy/bottoms/bottom-02.png",
+          "length": "knee"
+        },
+        {
+          "name": "빨간 트레이닝 반바지",
+          "src": "assets/avatars/boy/bottoms/bottom-03.png",
+          "length": "knee"
+        },
+        {
+          "name": "올리브 등산 반바지",
+          "src": "assets/avatars/boy/bottoms/bottom-04.png",
+          "length": "knee"
+        },
+        {
+          "name": "파란 청바지",
+          "src": "assets/avatars/boy/bottoms/bottom-05.png",
+          "length": "ankle"
+        },
+        {
+          "name": "차콜 조거팬츠",
+          "src": "assets/avatars/boy/bottoms/bottom-06.png",
+          "length": "ankle"
+        },
+        {
+          "name": "베이지 치노",
+          "src": "assets/avatars/boy/bottoms/bottom-07.png",
+          "length": "ankle"
+        },
+        {
+          "name": "올리브 카고 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-08.png",
+          "length": "ankle"
+        },
+        {
+          "name": "갈색 코듀로이",
+          "src": "assets/avatars/boy/bottoms/bottom-09.png",
+          "length": "ankle"
+        },
+        {
+          "name": "남색 정장바지",
+          "src": "assets/avatars/boy/bottoms/bottom-10.png",
+          "length": "ankle"
+        },
+        {
+          "name": "버건디 체크 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-11.png",
+          "length": "ankle"
+        },
+        {
+          "name": "파란 우비 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-12.png",
+          "length": "ankle"
+        },
+        {
+          "name": "우주 탐험 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-13.png",
+          "length": "ankle"
+        },
+        {
+          "name": "보라 턱시도 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-14.png",
+          "length": "ankle"
+        },
+        {
+          "name": "파란 레이싱 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-15.png",
+          "length": "ankle"
+        },
+        {
+          "name": "민트 플리스 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-16.png",
+          "length": "ankle"
+        },
+        {
+          "name": "왕자 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-17.png",
+          "length": "ankle"
+        },
+        {
+          "name": "해적 무릎바지",
+          "src": "assets/avatars/boy/bottoms/bottom-18.png",
+          "length": "knee"
+        },
+        {
+          "name": "진청 롤업 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-19.png",
+          "collection": "additional-20",
+          "sourceIndex": 1,
+          "length": "ankle"
+        },
+        {
+          "name": "초록 줄무늬 조거팬츠",
+          "src": "assets/avatars/boy/bottoms/bottom-20.png",
+          "collection": "additional-20",
+          "sourceIndex": 2,
+          "length": "ankle"
+        },
+        {
+          "name": "연청 롤업 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-21.png",
+          "collection": "additional-20",
+          "sourceIndex": 3,
+          "length": "ankle"
+        },
+        {
+          "name": "베이지 카고 반바지",
+          "src": "assets/avatars/boy/bottoms/bottom-22.png",
+          "collection": "additional-20",
+          "sourceIndex": 4,
+          "length": "knee"
+        },
+        {
+          "name": "크림 치노 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-23.png",
+          "collection": "additional-20",
+          "sourceIndex": 5,
+          "length": "ankle"
+        },
+        {
+          "name": "라벤더 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-24.png",
+          "collection": "additional-20",
+          "sourceIndex": 6,
+          "length": "ankle"
+        },
+        {
+          "name": "갈색 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-25.png",
+          "collection": "additional-20",
+          "sourceIndex": 7,
+          "length": "ankle"
+        },
+        {
+          "name": "베이지 롤업 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-26.png",
+          "collection": "additional-20",
+          "sourceIndex": 8,
+          "length": "ankle"
+        },
+        {
+          "name": "갈색 체크 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-27.png",
+          "collection": "additional-20",
+          "sourceIndex": 9,
+          "length": "ankle"
+        },
+        {
+          "name": "파란 청바지",
+          "src": "assets/avatars/boy/bottoms/bottom-28.png",
+          "collection": "additional-20",
+          "sourceIndex": 10,
+          "length": "ankle"
+        },
+        {
+          "name": "크림 끈 조거팬츠",
+          "src": "assets/avatars/boy/bottoms/bottom-29.png",
+          "collection": "additional-20",
+          "sourceIndex": 11,
+          "length": "ankle"
+        },
+        {
+          "name": "차콜 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-30.png",
+          "collection": "additional-20",
+          "sourceIndex": 12,
+          "length": "ankle"
+        },
+        {
+          "name": "올리브 카고 조거팬츠",
+          "src": "assets/avatars/boy/bottoms/bottom-31.png",
+          "collection": "additional-20",
+          "sourceIndex": 13,
+          "length": "ankle"
+        },
+        {
+          "name": "네이비 끈 조거팬츠",
+          "src": "assets/avatars/boy/bottoms/bottom-32.png",
+          "collection": "additional-20",
+          "sourceIndex": 14,
+          "length": "ankle"
+        },
+        {
+          "name": "분홍 롤업 반바지",
+          "src": "assets/avatars/boy/bottoms/bottom-33.png",
+          "collection": "additional-20",
+          "sourceIndex": 15,
+          "length": "knee"
+        },
+        {
+          "name": "연청 롤업 반바지",
+          "src": "assets/avatars/boy/bottoms/bottom-34.png",
+          "collection": "additional-20",
+          "sourceIndex": 16,
+          "length": "knee"
+        },
+        {
+          "name": "보라 카고 조거팬츠",
+          "src": "assets/avatars/boy/bottoms/bottom-35.png",
+          "collection": "additional-20",
+          "sourceIndex": 17,
+          "length": "ankle"
+        },
+        {
+          "name": "아이보리 세로 줄무늬 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-36.png",
+          "collection": "additional-20",
+          "sourceIndex": 18,
+          "length": "ankle"
+        },
+        {
+          "name": "검정 바지",
+          "src": "assets/avatars/boy/bottoms/bottom-37.png",
+          "collection": "additional-20",
+          "sourceIndex": 19,
+          "length": "ankle"
+        },
+        {
+          "name": "노란 롤업 반바지",
+          "src": "assets/avatars/boy/bottoms/bottom-38.png",
+          "collection": "additional-20",
+          "sourceIndex": 20,
+          "length": "knee"
+        }
+      ],
+      "additionalFitPreview": "reference/clothing-samples/boy-fitted-preview.png"
+    },
+    "girl": {
+      "base": "assets/avatars/girl/base/expression-base.png",
+      "items": [
+        {
+          "name": "세이지 A라인 치마",
+          "src": "assets/avatars/girl/bottoms/bottom-01.png",
+          "length": "knee"
+        },
+        {
+          "name": "남색 주름치마",
+          "src": "assets/avatars/girl/bottoms/bottom-02.png",
+          "length": "knee"
+        },
+        {
+          "name": "로즈핑크 캉캉치마",
+          "src": "assets/avatars/girl/bottoms/bottom-03.png",
+          "length": "knee"
+        },
+        {
+          "name": "앞단추 데님 치마",
+          "src": "assets/avatars/girl/bottoms/bottom-04.png",
+          "length": "knee"
+        },
+        {
+          "name": "노란 깅엄 치마",
+          "src": "assets/avatars/girl/bottoms/bottom-05.png",
+          "length": "knee"
+        },
+        {
+          "name": "라벤더 물결 밑단 치마",
+          "src": "assets/avatars/girl/bottoms/bottom-06.png",
+          "length": "knee"
+        },
+        {
+          "name": "연청 반바지",
+          "src": "assets/avatars/girl/bottoms/bottom-07.png",
+          "length": "knee"
+        },
+        {
+          "name": "코럴 트레이닝 반바지",
+          "src": "assets/avatars/girl/bottoms/bottom-08.png",
+          "length": "knee"
+        },
+        {
+          "name": "크림 벨트 반바지",
+          "src": "assets/avatars/girl/bottoms/bottom-09.png",
+          "length": "knee"
+        },
+        {
+          "name": "초록 카고 반바지",
+          "src": "assets/avatars/girl/bottoms/bottom-10.png",
+          "length": "knee"
+        },
+        {
+          "name": "연청 일자 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-11.png",
+          "length": "ankle"
+        },
+        {
+          "name": "라벤더 조거팬츠",
+          "src": "assets/avatars/girl/bottoms/bottom-12.png",
+          "length": "ankle"
+        },
+        {
+          "name": "베이지 코듀로이",
+          "src": "assets/avatars/girl/bottoms/bottom-13.png",
+          "length": "ankle"
+        },
+        {
+          "name": "남색 체크 와이드 팬츠",
+          "src": "assets/avatars/girl/bottoms/bottom-14.png",
+          "length": "ankle"
+        },
+        {
+          "name": "노란 우비 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-15.png",
+          "length": "ankle"
+        },
+        {
+          "name": "라일락 우주 탐험 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-16.png",
+          "length": "ankle"
+        },
+        {
+          "name": "공주 치마",
+          "src": "assets/avatars/girl/bottoms/bottom-17.png",
+          "length": "knee"
+        },
+        {
+          "name": "해적 큐롯",
+          "src": "assets/avatars/girl/bottoms/bottom-18.png",
+          "length": "knee"
+        },
+        {
+          "name": "진청 롤업 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-19.png",
+          "collection": "additional-20",
+          "sourceIndex": 1,
+          "length": "ankle"
+        },
+        {
+          "name": "초록 줄무늬 조거팬츠",
+          "src": "assets/avatars/girl/bottoms/bottom-20.png",
+          "collection": "additional-20",
+          "sourceIndex": 2,
+          "length": "ankle"
+        },
+        {
+          "name": "연청 롤업 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-21.png",
+          "collection": "additional-20",
+          "sourceIndex": 3,
+          "length": "ankle"
+        },
+        {
+          "name": "베이지 카고 반바지",
+          "src": "assets/avatars/girl/bottoms/bottom-22.png",
+          "collection": "additional-20",
+          "sourceIndex": 4,
+          "length": "knee"
+        },
+        {
+          "name": "크림 치노 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-23.png",
+          "collection": "additional-20",
+          "sourceIndex": 5,
+          "length": "ankle"
+        },
+        {
+          "name": "라벤더 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-24.png",
+          "collection": "additional-20",
+          "sourceIndex": 6,
+          "length": "ankle"
+        },
+        {
+          "name": "갈색 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-25.png",
+          "collection": "additional-20",
+          "sourceIndex": 7,
+          "length": "ankle"
+        },
+        {
+          "name": "베이지 롤업 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-26.png",
+          "collection": "additional-20",
+          "sourceIndex": 8,
+          "length": "ankle"
+        },
+        {
+          "name": "갈색 체크 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-27.png",
+          "collection": "additional-20",
+          "sourceIndex": 9,
+          "length": "ankle"
+        },
+        {
+          "name": "파란 청바지",
+          "src": "assets/avatars/girl/bottoms/bottom-28.png",
+          "collection": "additional-20",
+          "sourceIndex": 10,
+          "length": "ankle"
+        },
+        {
+          "name": "크림 끈 조거팬츠",
+          "src": "assets/avatars/girl/bottoms/bottom-29.png",
+          "collection": "additional-20",
+          "sourceIndex": 11,
+          "length": "ankle"
+        },
+        {
+          "name": "차콜 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-30.png",
+          "collection": "additional-20",
+          "sourceIndex": 12,
+          "length": "ankle"
+        },
+        {
+          "name": "올리브 카고 조거팬츠",
+          "src": "assets/avatars/girl/bottoms/bottom-31.png",
+          "collection": "additional-20",
+          "sourceIndex": 13,
+          "length": "ankle"
+        },
+        {
+          "name": "네이비 끈 조거팬츠",
+          "src": "assets/avatars/girl/bottoms/bottom-32.png",
+          "collection": "additional-20",
+          "sourceIndex": 14,
+          "length": "ankle"
+        },
+        {
+          "name": "분홍 롤업 반바지",
+          "src": "assets/avatars/girl/bottoms/bottom-33.png",
+          "collection": "additional-20",
+          "sourceIndex": 15,
+          "length": "knee"
+        },
+        {
+          "name": "연청 롤업 반바지",
+          "src": "assets/avatars/girl/bottoms/bottom-34.png",
+          "collection": "additional-20",
+          "sourceIndex": 16,
+          "length": "knee"
+        },
+        {
+          "name": "보라 카고 조거팬츠",
+          "src": "assets/avatars/girl/bottoms/bottom-35.png",
+          "collection": "additional-20",
+          "sourceIndex": 17,
+          "length": "ankle"
+        },
+        {
+          "name": "아이보리 세로 줄무늬 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-36.png",
+          "collection": "additional-20",
+          "sourceIndex": 18,
+          "length": "ankle"
+        },
+        {
+          "name": "검정 바지",
+          "src": "assets/avatars/girl/bottoms/bottom-37.png",
+          "collection": "additional-20",
+          "sourceIndex": 19,
+          "length": "ankle"
+        },
+        {
+          "name": "노란 롤업 반바지",
+          "src": "assets/avatars/girl/bottoms/bottom-38.png",
+          "collection": "additional-20",
+          "sourceIndex": 20,
+          "length": "knee"
+        }
+      ],
+      "additionalFitPreview": "reference/clothing-samples/girl-fitted-preview.png"
+    }
+  },
+  "shoesByBase": {
+    "boy": {
+      "base": "assets/avatars/boy/base/expression-base.png",
+      "items": [
+        {
+          "name": "파란 끈 운동화",
+          "src": "assets/avatars/boy/shoes/shoe-01.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-01-under-pants.png"
+        },
+        {
+          "name": "빨간 캔버스화",
+          "src": "assets/avatars/boy/shoes/shoe-02.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-02-under-pants.png"
+        },
+        {
+          "name": "크림·초록 벨크로 운동화",
+          "src": "assets/avatars/boy/shoes/shoe-03.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-03-under-pants.png"
+        },
+        {
+          "name": "흰색·주황 러닝화",
+          "src": "assets/avatars/boy/shoes/shoe-04.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-04-under-pants.png"
+        },
+        {
+          "name": "검정 끈 구두",
+          "src": "assets/avatars/boy/shoes/shoe-05.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-05-under-pants.png"
+        },
+        {
+          "name": "갈색 로퍼",
+          "src": "assets/avatars/boy/shoes/shoe-06.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-06-under-pants.png"
+        },
+        {
+          "name": "남색 버클 구두",
+          "src": "assets/avatars/boy/shoes/shoe-07.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-07-under-pants.png"
+        },
+        {
+          "name": "흑백 윙팁 구두",
+          "src": "assets/avatars/boy/shoes/shoe-08.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-08-under-pants.png"
+        },
+        {
+          "name": "노란 장화",
+          "src": "assets/avatars/boy/shoes/shoe-09.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-09-under-pants.png"
+        },
+        {
+          "name": "올리브 등산화",
+          "src": "assets/avatars/boy/shoes/shoe-10.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-10-under-pants.png"
+        },
+        {
+          "name": "하늘색 우주 부츠",
+          "src": "assets/avatars/boy/shoes/shoe-11.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-11-under-pants.png"
+        },
+        {
+          "name": "파랑·노랑 레이싱화",
+          "src": "assets/avatars/boy/shoes/shoe-12.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-12-under-pants.png"
+        },
+        {
+          "name": "갈색 해적 버클 부츠",
+          "src": "assets/avatars/boy/shoes/shoe-13.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-13-under-pants.png"
+        },
+        {
+          "name": "검정 해적 접이식 부츠",
+          "src": "assets/avatars/boy/shoes/shoe-14.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-14-under-pants.png"
+        },
+        {
+          "name": "왕자 금장 구두",
+          "src": "assets/avatars/boy/shoes/shoe-15.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-15-under-pants.png"
+        },
+        {
+          "name": "왕자 네이비 궁정 부츠",
+          "src": "assets/avatars/boy/shoes/shoe-16.png",
+          "underLongPantsSrc": "assets/avatars/boy/shoes/shoe-16-under-pants.png"
+        }
+      ]
+    },
+    "girl": {
+      "base": "assets/avatars/girl/base/expression-base.png",
+      "items": [
+        {
+          "name": "로즈 하트 운동화",
+          "src": "assets/avatars/girl/shoes/shoe-01.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-01-under-pants.png"
+        },
+        {
+          "name": "라일락 캔버스화",
+          "src": "assets/avatars/girl/shoes/shoe-02.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-02-under-pants.png"
+        },
+        {
+          "name": "민트 벨크로 운동화",
+          "src": "assets/avatars/girl/shoes/shoe-03.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-03-under-pants.png"
+        },
+        {
+          "name": "노랑·흰색 러닝화",
+          "src": "assets/avatars/girl/shoes/shoe-04.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-04-under-pants.png"
+        },
+        {
+          "name": "빨간 메리제인 구두",
+          "src": "assets/avatars/girl/shoes/shoe-05.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-05-under-pants.png"
+        },
+        {
+          "name": "초콜릿 로퍼",
+          "src": "assets/avatars/girl/shoes/shoe-06.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-06-under-pants.png"
+        },
+        {
+          "name": "아이보리 물결 플랫",
+          "src": "assets/avatars/girl/shoes/shoe-07.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-07-under-pants.png"
+        },
+        {
+          "name": "남색 리본 플랫",
+          "src": "assets/avatars/girl/shoes/shoe-08.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-08-under-pants.png"
+        },
+        {
+          "name": "노란 장화",
+          "src": "assets/avatars/girl/shoes/shoe-09.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-09-under-pants.png"
+        },
+        {
+          "name": "초록 등산 부츠",
+          "src": "assets/avatars/girl/shoes/shoe-10.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-10-under-pants.png"
+        },
+        {
+          "name": "라일락 우주 부츠",
+          "src": "assets/avatars/girl/shoes/shoe-11.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-11-under-pants.png"
+        },
+        {
+          "name": "코럴·보라 레이싱화",
+          "src": "assets/avatars/girl/shoes/shoe-12.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-12-under-pants.png"
+        },
+        {
+          "name": "청록 커프 해적 부츠",
+          "src": "assets/avatars/girl/shoes/shoe-13.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-13-under-pants.png"
+        },
+        {
+          "name": "갈색 금버클 해적 부츠",
+          "src": "assets/avatars/girl/shoes/shoe-14.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-14-under-pants.png"
+        },
+        {
+          "name": "공주 장미 하트 구두",
+          "src": "assets/avatars/girl/shoes/shoe-15.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-15-under-pants.png"
+        },
+        {
+          "name": "공주 라벤더 왕관 구두",
+          "src": "assets/avatars/girl/shoes/shoe-16.png",
+          "underLongPantsSrc": "assets/avatars/girl/shoes/shoe-16-under-pants.png"
+        }
+      ]
+    }
+  },
+  "backgroundPresets": [
+    {
+      "name": "크림",
+      "color": "#fff1d4"
+    },
+    {
+      "name": "하늘",
+      "color": "#daeafa"
+    },
+    {
+      "name": "라벤더",
+      "color": "#eee2fa"
+    }
+  ],
+  "faceShapesByBase": {
+    "boy": {
+      "defaultId": "round",
+      "items": [
+        {
+          "id": "round",
+          "name": "동그란 얼굴형",
+          "baseSrc": "assets/avatars/boy/base/expression-base.png",
+          "faceSrcByTone": {
+            "peach": "assets/avatars/boy/skin-colors/face-peach.png",
+            "ivory": "assets/avatars/boy/skin-colors/face-ivory.png",
+            "honey": "assets/avatars/boy/skin-colors/face-honey.png",
+            "caramel": "assets/avatars/boy/skin-colors/face-caramel.png",
+            "cocoa": "assets/avatars/boy/skin-colors/face-cocoa.png",
+            "deep": "assets/avatars/boy/skin-colors/face-deep.png",
+            "pink": "assets/avatars/boy/skin-colors/face-pink.png",
+            "blue": "assets/avatars/boy/skin-colors/face-blue.png",
+            "mint": "assets/avatars/boy/skin-colors/face-mint.png",
+            "lavender": "assets/avatars/boy/skin-colors/face-lavender.png"
+          },
+          "thumbnail": "assets/avatars/boy/face-shapes/round-thumb.png"
+        },
+        {
+          "id": "oval",
+          "name": "타원형 얼굴",
+          "baseSrc": "assets/avatars/boy/face-shapes/oval-base.png",
+          "faceSrcByTone": {
+            "peach": "assets/avatars/boy/face-shapes/oval-peach.png",
+            "ivory": "assets/avatars/boy/face-shapes/oval-ivory.png",
+            "honey": "assets/avatars/boy/face-shapes/oval-honey.png",
+            "caramel": "assets/avatars/boy/face-shapes/oval-caramel.png",
+            "cocoa": "assets/avatars/boy/face-shapes/oval-cocoa.png",
+            "deep": "assets/avatars/boy/face-shapes/oval-deep.png",
+            "pink": "assets/avatars/boy/face-shapes/oval-pink.png",
+            "blue": "assets/avatars/boy/face-shapes/oval-blue.png",
+            "mint": "assets/avatars/boy/face-shapes/oval-mint.png",
+            "lavender": "assets/avatars/boy/face-shapes/oval-lavender.png"
+          },
+          "thumbnail": "assets/avatars/boy/face-shapes/oval-thumb.png"
+        },
+        {
+          "id": "square",
+          "name": "둥근 사각형 얼굴",
+          "baseSrc": "assets/avatars/boy/face-shapes/square-base.png",
+          "faceSrcByTone": {
+            "peach": "assets/avatars/boy/face-shapes/square-peach.png",
+            "ivory": "assets/avatars/boy/face-shapes/square-ivory.png",
+            "honey": "assets/avatars/boy/face-shapes/square-honey.png",
+            "caramel": "assets/avatars/boy/face-shapes/square-caramel.png",
+            "cocoa": "assets/avatars/boy/face-shapes/square-cocoa.png",
+            "deep": "assets/avatars/boy/face-shapes/square-deep.png",
+            "pink": "assets/avatars/boy/face-shapes/square-pink.png",
+            "blue": "assets/avatars/boy/face-shapes/square-blue.png",
+            "mint": "assets/avatars/boy/face-shapes/square-mint.png",
+            "lavender": "assets/avatars/boy/face-shapes/square-lavender.png"
+          },
+          "thumbnail": "assets/avatars/boy/face-shapes/square-thumb.png"
+        },
+        {
+          "id": "heart",
+          "name": "하트형 얼굴",
+          "baseSrc": "assets/avatars/boy/face-shapes/heart-base.png",
+          "faceSrcByTone": {
+            "peach": "assets/avatars/boy/face-shapes/heart-peach.png",
+            "ivory": "assets/avatars/boy/face-shapes/heart-ivory.png",
+            "honey": "assets/avatars/boy/face-shapes/heart-honey.png",
+            "caramel": "assets/avatars/boy/face-shapes/heart-caramel.png",
+            "cocoa": "assets/avatars/boy/face-shapes/heart-cocoa.png",
+            "deep": "assets/avatars/boy/face-shapes/heart-deep.png",
+            "pink": "assets/avatars/boy/face-shapes/heart-pink.png",
+            "blue": "assets/avatars/boy/face-shapes/heart-blue.png",
+            "mint": "assets/avatars/boy/face-shapes/heart-mint.png",
+            "lavender": "assets/avatars/boy/face-shapes/heart-lavender.png"
+          },
+          "thumbnail": "assets/avatars/boy/face-shapes/heart-thumb.png"
+        }
+      ]
+    },
+    "girl": {
+      "defaultId": "round",
+      "items": [
+        {
+          "id": "round",
+          "name": "동그란 얼굴형",
+          "baseSrc": "assets/avatars/girl/base/expression-base.png",
+          "faceSrcByTone": {
+            "peach": "assets/avatars/girl/skin-colors/face-peach.png",
+            "ivory": "assets/avatars/girl/skin-colors/face-ivory.png",
+            "honey": "assets/avatars/girl/skin-colors/face-honey.png",
+            "caramel": "assets/avatars/girl/skin-colors/face-caramel.png",
+            "cocoa": "assets/avatars/girl/skin-colors/face-cocoa.png",
+            "deep": "assets/avatars/girl/skin-colors/face-deep.png",
+            "pink": "assets/avatars/girl/skin-colors/face-pink.png",
+            "blue": "assets/avatars/girl/skin-colors/face-blue.png",
+            "mint": "assets/avatars/girl/skin-colors/face-mint.png",
+            "lavender": "assets/avatars/girl/skin-colors/face-lavender.png"
+          },
+          "thumbnail": "assets/avatars/girl/face-shapes/round-thumb.png"
+        },
+        {
+          "id": "oval",
+          "name": "타원형 얼굴",
+          "baseSrc": "assets/avatars/girl/face-shapes/oval-base.png",
+          "faceSrcByTone": {
+            "peach": "assets/avatars/girl/face-shapes/oval-peach.png",
+            "ivory": "assets/avatars/girl/face-shapes/oval-ivory.png",
+            "honey": "assets/avatars/girl/face-shapes/oval-honey.png",
+            "caramel": "assets/avatars/girl/face-shapes/oval-caramel.png",
+            "cocoa": "assets/avatars/girl/face-shapes/oval-cocoa.png",
+            "deep": "assets/avatars/girl/face-shapes/oval-deep.png",
+            "pink": "assets/avatars/girl/face-shapes/oval-pink.png",
+            "blue": "assets/avatars/girl/face-shapes/oval-blue.png",
+            "mint": "assets/avatars/girl/face-shapes/oval-mint.png",
+            "lavender": "assets/avatars/girl/face-shapes/oval-lavender.png"
+          },
+          "thumbnail": "assets/avatars/girl/face-shapes/oval-thumb.png"
+        },
+        {
+          "id": "square",
+          "name": "둥근 사각형 얼굴",
+          "baseSrc": "assets/avatars/girl/face-shapes/square-base.png",
+          "faceSrcByTone": {
+            "peach": "assets/avatars/girl/face-shapes/square-peach.png",
+            "ivory": "assets/avatars/girl/face-shapes/square-ivory.png",
+            "honey": "assets/avatars/girl/face-shapes/square-honey.png",
+            "caramel": "assets/avatars/girl/face-shapes/square-caramel.png",
+            "cocoa": "assets/avatars/girl/face-shapes/square-cocoa.png",
+            "deep": "assets/avatars/girl/face-shapes/square-deep.png",
+            "pink": "assets/avatars/girl/face-shapes/square-pink.png",
+            "blue": "assets/avatars/girl/face-shapes/square-blue.png",
+            "mint": "assets/avatars/girl/face-shapes/square-mint.png",
+            "lavender": "assets/avatars/girl/face-shapes/square-lavender.png"
+          },
+          "thumbnail": "assets/avatars/girl/face-shapes/square-thumb.png"
+        },
+        {
+          "id": "heart",
+          "name": "하트형 얼굴",
+          "baseSrc": "assets/avatars/girl/face-shapes/heart-base.png",
+          "faceSrcByTone": {
+            "peach": "assets/avatars/girl/face-shapes/heart-peach.png",
+            "ivory": "assets/avatars/girl/face-shapes/heart-ivory.png",
+            "honey": "assets/avatars/girl/face-shapes/heart-honey.png",
+            "caramel": "assets/avatars/girl/face-shapes/heart-caramel.png",
+            "cocoa": "assets/avatars/girl/face-shapes/heart-cocoa.png",
+            "deep": "assets/avatars/girl/face-shapes/heart-deep.png",
+            "pink": "assets/avatars/girl/face-shapes/heart-pink.png",
+            "blue": "assets/avatars/girl/face-shapes/heart-blue.png",
+            "mint": "assets/avatars/girl/face-shapes/heart-mint.png",
+            "lavender": "assets/avatars/girl/face-shapes/heart-lavender.png"
+          },
+          "thumbnail": "assets/avatars/girl/face-shapes/heart-thumb.png"
+        }
+      ]
+    }
+  }
+}

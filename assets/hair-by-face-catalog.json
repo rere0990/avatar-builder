@@ -1,0 +1,342 @@
+{
+  "boy": {
+    "round": [
+      {
+        "id": "hair-01",
+        "name": "둥근 곱슬머리",
+        "src": "assets/avatars/boy/hair-by-face/round/hair-01.png"
+      },
+      {
+        "id": "hair-02",
+        "name": "단정한 옆가르마",
+        "src": "assets/avatars/boy/hair-by-face/round/hair-02.png"
+      },
+      {
+        "id": "hair-03",
+        "name": "짧은 스포츠 머리",
+        "src": "assets/avatars/boy/hair-by-face/round/hair-03.png"
+      },
+      {
+        "id": "hair-04",
+        "name": "올린 삐죽머리",
+        "src": "assets/avatars/boy/hair-by-face/round/hair-04.png"
+      },
+      {
+        "id": "hair-05",
+        "name": "둥근 바가지 머리",
+        "src": "assets/avatars/boy/hair-by-face/round/hair-05.png"
+      },
+      {
+        "id": "hair-06",
+        "name": "헝클어진 짧은 머리",
+        "src": "assets/avatars/boy/hair-by-face/round/hair-06.png"
+      },
+      {
+        "id": "hair-07",
+        "name": "가운데 가르마",
+        "src": "assets/avatars/boy/hair-by-face/round/hair-07.png"
+      },
+      {
+        "id": "hair-08",
+        "name": "가운데를 세운 짧은 머리",
+        "src": "assets/avatars/boy/hair-by-face/round/hair-08.png"
+      }
+    ],
+    "oval": [
+      {
+        "id": "hair-01",
+        "name": "둥근 곱슬머리",
+        "src": "assets/avatars/boy/hair-by-face/oval/hair-01.png"
+      },
+      {
+        "id": "hair-02",
+        "name": "단정한 옆가르마",
+        "src": "assets/avatars/boy/hair-by-face/oval/hair-02.png"
+      },
+      {
+        "id": "hair-03",
+        "name": "짧은 스포츠 머리",
+        "src": "assets/avatars/boy/hair-by-face/oval/hair-03.png"
+      },
+      {
+        "id": "hair-04",
+        "name": "올린 삐죽머리",
+        "src": "assets/avatars/boy/hair-by-face/oval/hair-04.png"
+      },
+      {
+        "id": "hair-05",
+        "name": "둥근 바가지 머리",
+        "src": "assets/avatars/boy/hair-by-face/oval/hair-05.png"
+      },
+      {
+        "id": "hair-06",
+        "name": "헝클어진 짧은 머리",
+        "src": "assets/avatars/boy/hair-by-face/oval/hair-06.png"
+      },
+      {
+        "id": "hair-07",
+        "name": "가운데 가르마",
+        "src": "assets/avatars/boy/hair-by-face/oval/hair-07.png"
+      },
+      {
+        "id": "hair-08",
+        "name": "가운데를 세운 짧은 머리",
+        "src": "assets/avatars/boy/hair-by-face/oval/hair-08.png"
+      }
+    ],
+    "square": [
+      {
+        "id": "hair-01",
+        "name": "둥근 곱슬머리",
+        "src": "assets/avatars/boy/hair-by-face/square/hair-01.png"
+      },
+      {
+        "id": "hair-02",
+        "name": "단정한 옆가르마",
+        "src": "assets/avatars/boy/hair-by-face/square/hair-02.png"
+      },
+      {
+        "id": "hair-03",
+        "name": "짧은 스포츠 머리",
+        "src": "assets/avatars/boy/hair-by-face/square/hair-03.png"
+      },
+      {
+        "id": "hair-04",
+        "name": "올린 삐죽머리",
+        "src": "assets/avatars/boy/hair-by-face/square/hair-04.png"
+      },
+      {
+        "id": "hair-05",
+        "name": "둥근 바가지 머리",
+        "src": "assets/avatars/boy/hair-by-face/square/hair-05.png"
+      },
+      {
+        "id": "hair-06",
+        "name": "헝클어진 짧은 머리",
+        "src": "assets/avatars/boy/hair-by-face/square/hair-06.png"
+      },
+      {
+        "id": "hair-07",
+        "name": "가운데 가르마",
+        "src": "assets/avatars/boy/hair-by-face/square/hair-07.png"
+      },
+      {
+        "id": "hair-08",
+        "name": "가운데를 세운 짧은 머리",
+        "src": "assets/avatars/boy/hair-by-face/square/hair-08.png"
+      }
+    ],
+    "heart": [
+      {
+        "id": "hair-01",
+        "name": "둥근 곱슬머리",
+        "src": "assets/avatars/boy/hair-by-face/heart/hair-01.png"
+      },
+      {
+        "id": "hair-02",
+        "name": "단정한 옆가르마",
+        "src": "assets/avatars/boy/hair-by-face/heart/hair-02.png"
+      },
+      {
+        "id": "hair-03",
+        "name": "짧은 스포츠 머리",
+        "src": "assets/avatars/boy/hair-by-face/heart/hair-03.png"
+      },
+      {
+        "id": "hair-04",
+        "name": "올린 삐죽머리",
+        "src": "assets/avatars/boy/hair-by-face/heart/hair-04.png"
+      },
+      {
+        "id": "hair-05",
+        "name": "둥근 바가지 머리",
+        "src": "assets/avatars/boy/hair-by-face/heart/hair-05.png"
+      },
+      {
+        "id": "hair-06",
+        "name": "헝클어진 짧은 머리",
+        "src": "assets/avatars/boy/hair-by-face/heart/hair-06.png"
+      },
+      {
+        "id": "hair-07",
+        "name": "가운데 가르마",
+        "src": "assets/avatars/boy/hair-by-face/heart/hair-07.png"
+      },
+      {
+        "id": "hair-08",
+        "name": "가운데를 세운 짧은 머리",
+        "src": "assets/avatars/boy/hair-by-face/heart/hair-08.png"
+      }
+    ]
+  },
+  "girl": {
+    "round": [
+      {
+        "id": "hair-01",
+        "name": "턱선 단발",
+        "src": "assets/avatars/girl/hair-by-face/round/hair-01.png"
+      },
+      {
+        "id": "hair-02",
+        "name": "긴 생머리",
+        "src": "assets/avatars/girl/hair-by-face/round/hair-02.png"
+      },
+      {
+        "id": "hair-03",
+        "name": "높은 포니테일",
+        "src": "assets/avatars/girl/hair-by-face/round/hair-03.png"
+      },
+      {
+        "id": "hair-04",
+        "name": "양갈래 땋은 머리",
+        "src": "assets/avatars/girl/hair-by-face/round/hair-04.png"
+      },
+      {
+        "id": "hair-05",
+        "name": "양쪽 번",
+        "src": "assets/avatars/girl/hair-by-face/round/hair-05.png"
+      },
+      {
+        "id": "hair-06",
+        "name": "긴 웨이브",
+        "src": "assets/avatars/girl/hair-by-face/round/hair-06.png"
+      },
+      {
+        "id": "hair-07",
+        "name": "옆으로 땋은 머리",
+        "src": "assets/avatars/girl/hair-by-face/round/hair-07.png"
+      },
+      {
+        "id": "hair-08",
+        "name": "끝이 바깥으로 뻗은 중단발",
+        "src": "assets/avatars/girl/hair-by-face/round/hair-08.png"
+      }
+    ],
+    "oval": [
+      {
+        "id": "hair-01",
+        "name": "턱선 단발",
+        "src": "assets/avatars/girl/hair-by-face/oval/hair-01.png"
+      },
+      {
+        "id": "hair-02",
+        "name": "긴 생머리",
+        "src": "assets/avatars/girl/hair-by-face/oval/hair-02.png"
+      },
+      {
+        "id": "hair-03",
+        "name": "높은 포니테일",
+        "src": "assets/avatars/girl/hair-by-face/oval/hair-03.png"
+      },
+      {
+        "id": "hair-04",
+        "name": "양갈래 땋은 머리",
+        "src": "assets/avatars/girl/hair-by-face/oval/hair-04.png"
+      },
+      {
+        "id": "hair-05",
+        "name": "양쪽 번",
+        "src": "assets/avatars/girl/hair-by-face/oval/hair-05.png"
+      },
+      {
+        "id": "hair-06",
+        "name": "긴 웨이브",
+        "src": "assets/avatars/girl/hair-by-face/oval/hair-06.png"
+      },
+      {
+        "id": "hair-07",
+        "name": "옆으로 땋은 머리",
+        "src": "assets/avatars/girl/hair-by-face/oval/hair-07.png"
+      },
+      {
+        "id": "hair-08",
+        "name": "끝이 바깥으로 뻗은 중단발",
+        "src": "assets/avatars/girl/hair-by-face/oval/hair-08.png"
+      }
+    ],
+    "square": [
+      {
+        "id": "hair-01",
+        "name": "턱선 단발",
+        "src": "assets/avatars/girl/hair-by-face/square/hair-01.png"
+      },
+      {
+        "id": "hair-02",
+        "name": "긴 생머리",
+        "src": "assets/avatars/girl/hair-by-face/square/hair-02.png"
+      },
+      {
+        "id": "hair-03",
+        "name": "높은 포니테일",
+        "src": "assets/avatars/girl/hair-by-face/square/hair-03.png"
+      },
+      {
+        "id": "hair-04",
+        "name": "양갈래 땋은 머리",
+        "src": "assets/avatars/girl/hair-by-face/square/hair-04.png"
+      },
+      {
+        "id": "hair-05",
+        "name": "양쪽 번",
+        "src": "assets/avatars/girl/hair-by-face/square/hair-05.png"
+      },
+      {
+        "id": "hair-06",
+        "name": "긴 웨이브",
+        "src": "assets/avatars/girl/hair-by-face/square/hair-06.png"
+      },
+      {
+        "id": "hair-07",
+        "name": "옆으로 땋은 머리",
+        "src": "assets/avatars/girl/hair-by-face/square/hair-07.png"
+      },
+      {
+        "id": "hair-08",
+        "name": "끝이 바깥으로 뻗은 중단발",
+        "src": "assets/avatars/girl/hair-by-face/square/hair-08.png"
+      }
+    ],
+    "heart": [
+      {
+        "id": "hair-01",
+        "name": "턱선 단발",
+        "src": "assets/avatars/girl/hair-by-face/heart/hair-01.png"
+      },
+      {
+        "id": "hair-02",
+        "name": "긴 생머리",
+        "src": "assets/avatars/girl/hair-by-face/heart/hair-02.png"
+      },
+      {
+        "id": "hair-03",
+        "name": "높은 포니테일",
+        "src": "assets/avatars/girl/hair-by-face/heart/hair-03.png"
+      },
+      {
+        "id": "hair-04",
+        "name": "양갈래 땋은 머리",
+        "src": "assets/avatars/girl/hair-by-face/heart/hair-04.png"
+      },
+      {
+        "id": "hair-05",
+        "name": "양쪽 번",
+        "src": "assets/avatars/girl/hair-by-face/heart/hair-05.png"
+      },
+      {
+        "id": "hair-06",
+        "name": "긴 웨이브",
+        "src": "assets/avatars/girl/hair-by-face/heart/hair-06.png"
+      },
+      {
+        "id": "hair-07",
+        "name": "옆으로 땋은 머리",
+        "src": "assets/avatars/girl/hair-by-face/heart/hair-07.png"
+      },
+      {
+        "id": "hair-08",
+        "name": "끝이 바깥으로 뻗은 중단발",
+        "src": "assets/avatars/girl/hair-by-face/heart/hair-08.png"
+      }
+    ]
+  }
+}

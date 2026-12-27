@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나만의 캐릭터 만들기</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+<link rel="stylesheet" href="css/app.css?v=20261227b">
+</head>
+<body>
+<!-- 1. 첫 화면: 일러스트의 캐릭터·팻말을 누르면 바로 꾸미기 시작 -->
+<section id="screen-start" class="screen start">
+  <h1 class="sr-only">나만의 캐릭터 만들기 — 어떤 캐릭터로 시작할까요?</h1>
+  <div class="start-stage">
+    <img src="assets/ui/start-screen-v2.png" alt="나만의 캐릭터 만들기 — 어떤 캐릭터로 시작할까요?" class="start-art" width="1440" height="1080">
+    <button type="button" class="start-pick boy" data-base="boy" aria-label="남자 캐릭터로 시작하기"></button>
+    <button type="button" class="start-pick girl" data-base="girl" aria-label="여자 캐릭터로 시작하기"></button>
+  </div>
+</section>
+
+<!-- 2. 꾸미기 -->
+<section id="screen-edit" class="screen edit" hidden>
+  <header class="topbar">
+    <button type="button" class="btn ghost" id="backToStart">← 캐릭터 다시 고르기</button>
+    <h2 id="stepTitle">꾸미기</h2>
+    <span class="step-count" id="stepCount"></span>
+  </header>
+  <nav class="steps" id="stepNav" aria-label="꾸미기 단계"></nav>
+  <div class="edit-layout">
+    <div class="preview-panel">
+      <div class="preview-frame">
+        <canvas id="avatar" width="1024" height="1024" aria-label="내 캐릭터 미리보기"></canvas>
+        <div class="loading" id="loading" hidden>그리는 중…</div>
+      </div>
+      <p class="status" id="status" role="status"></p>
+    </div>
+    <div class="options-panel">
+      <div id="hint" class="hint" hidden></div>
+      <div id="options"></div>
+    </div>
+  </div>
+  <footer class="pager">
+    <button type="button" class="btn" id="prevBtn">← 이전</button>
+    <button type="button" class="btn primary" id="nextBtn">다음 →</button>
+  </footer>
+</section>
+
+<!-- 4. 완성 -->
+<section id="screen-done" class="screen done" hidden>
+  <header class="topbar">
+    <button type="button" class="btn ghost" id="backToEdit">← 다시 꾸미기</button>
+    <h2>완성했어요!</h2>
+    <span></span>
+  </header>
+  <div class="done-body">
+    <img id="finalImg" alt="완성한 내 캐릭터">
+    <div class="done-actions">
+      <a class="btn primary big" id="downloadBtn" download="my-character.png">그림으로 저장하기</a>
+      <button type="button" class="btn" data-go="start">새로 만들기</button>
+    </div>
+  </div>
+</section>
+
+<script type="module" src="js/app.mjs?v=20261227b"></script>
+</body>
+</html>

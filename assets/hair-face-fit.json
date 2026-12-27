@@ -1,0 +1,386 @@
+{
+"assets/avatars/boy/hair-by-face/round/hair-01.png": [
+1.0,
+0.96,
+3,
+0
+],
+"assets/avatars/boy/hair-by-face/round/hair-02.png": [
+1.0,
+1.0,
+8,
+-10
+],
+"assets/avatars/boy/hair-by-face/round/hair-03.png": [
+1.0,
+1.0,
+5,
+0
+],
+"assets/avatars/boy/hair-by-face/round/hair-04.png": [
+1.0,
+1.0,
+9,
+0
+],
+"assets/avatars/boy/hair-by-face/round/hair-05.png": [
+1.0,
+1.0,
+5,
+0
+],
+"assets/avatars/boy/hair-by-face/round/hair-06.png": [
+1.0,
+1.0,
+-6,
+0
+],
+"assets/avatars/boy/hair-by-face/round/hair-07.png": [
+1.0,
+1.0,
+8,
+0
+],
+"assets/avatars/boy/hair-by-face/round/hair-08.png": [
+1.0,
+1.0,
+5,
+0
+],
+"assets/avatars/boy/hair-by-face/oval/hair-01.png": [
+1.0,
+0.96,
+-1,
+-12
+],
+"assets/avatars/boy/hair-by-face/oval/hair-02.png": [
+0.985,
+1.0,
+0,
+-6
+],
+"assets/avatars/boy/hair-by-face/oval/hair-03.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/boy/hair-by-face/oval/hair-04.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/boy/hair-by-face/oval/hair-05.png": [
+1.0,
+1.0,
+4,
+0
+],
+"assets/avatars/boy/hair-by-face/oval/hair-06.png": [
+1.0,
+1.0,
+-7,
+0
+],
+"assets/avatars/boy/hair-by-face/oval/hair-07.png": [
+1.0,
+1.0,
+6,
+0
+],
+"assets/avatars/boy/hair-by-face/oval/hair-08.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/boy/hair-by-face/square/hair-01.png": [
+0.985,
+1.0,
+1,
+0
+],
+"assets/avatars/boy/hair-by-face/square/hair-02.png": [
+1.0,
+1.0,
+11,
+-8
+],
+"assets/avatars/boy/hair-by-face/square/hair-03.png": [
+1.0,
+1.0,
+4,
+0
+],
+"assets/avatars/boy/hair-by-face/square/hair-04.png": [
+1.0,
+1.0,
+-3,
+0
+],
+"assets/avatars/boy/hair-by-face/square/hair-05.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/boy/hair-by-face/square/hair-06.png": [
+1.0,
+0.98,
+0,
+0
+],
+"assets/avatars/boy/hair-by-face/square/hair-07.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/boy/hair-by-face/square/hair-08.png": [
+1.0,
+1.0,
+5,
+0
+],
+"assets/avatars/boy/hair-by-face/heart/hair-01.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/boy/hair-by-face/heart/hair-02.png": [
+1.0,
+1.0,
+-3,
+0
+],
+"assets/avatars/boy/hair-by-face/heart/hair-03.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/boy/hair-by-face/heart/hair-04.png": [
+1.0,
+1.0,
+-6,
+0
+],
+"assets/avatars/boy/hair-by-face/heart/hair-05.png": [
+1.0,
+1.0,
+3,
+0
+],
+"assets/avatars/boy/hair-by-face/heart/hair-06.png": [
+1.0,
+1.0,
+-5,
+0
+],
+"assets/avatars/boy/hair-by-face/heart/hair-07.png": [
+1.0,
+1.0,
+-2,
+0
+],
+"assets/avatars/boy/hair-by-face/heart/hair-08.png": [
+1.0,
+1.0,
+3,
+4
+],
+"assets/avatars/girl/hair-by-face/round/hair-01.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/round/hair-02.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/round/hair-03.png": [
+1.0,
+1.0,
+0,
+-2
+],
+"assets/avatars/girl/hair-by-face/round/hair-04.png": [
+1.0,
+0.98,
+0,
+-8
+],
+"assets/avatars/girl/hair-by-face/round/hair-05.png": [
+1.0,
+0.98,
+-3,
+-6
+],
+"assets/avatars/girl/hair-by-face/round/hair-06.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/round/hair-07.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/round/hair-08.png": [
+1.0,
+1.0,
+2,
+0
+],
+"assets/avatars/girl/hair-by-face/oval/hair-01.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/oval/hair-02.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/oval/hair-03.png": [
+1.0,
+1.0,
+0,
+-4
+],
+"assets/avatars/girl/hair-by-face/oval/hair-04.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/oval/hair-05.png": [
+1.0,
+1.0,
+-3,
+0
+],
+"assets/avatars/girl/hair-by-face/oval/hair-06.png": [
+1.045,
+1.02,
+0,
+-2
+],
+"assets/avatars/girl/hair-by-face/oval/hair-07.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/oval/hair-08.png": [
+1.0,
+1.0,
+3,
+0
+],
+"assets/avatars/girl/hair-by-face/square/hair-01.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/square/hair-02.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/square/hair-03.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/square/hair-04.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/square/hair-05.png": [
+1.0,
+1.0,
+13,
+0
+],
+"assets/avatars/girl/hair-by-face/square/hair-06.png": [
+1.0,
+1.0,
+-3,
+-2
+],
+"assets/avatars/girl/hair-by-face/square/hair-07.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/square/hair-08.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/heart/hair-01.png": [
+1.0,
+0.98,
+0,
+-6
+],
+"assets/avatars/girl/hair-by-face/heart/hair-02.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/heart/hair-03.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/heart/hair-04.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/heart/hair-05.png": [
+1.0,
+0.98,
+-5,
+-8
+],
+"assets/avatars/girl/hair-by-face/heart/hair-06.png": [
+1.06,
+0.98,
+0,
+-6
+],
+"assets/avatars/girl/hair-by-face/heart/hair-07.png": [
+1.0,
+1.0,
+0,
+0
+],
+"assets/avatars/girl/hair-by-face/heart/hair-08.png": [
+1.0,
+1.0,
+0,
+0
+]
+}
